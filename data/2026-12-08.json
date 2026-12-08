@@ -1,0 +1,398 @@
+{
+  "generatedAt": 1796728116119,
+  "surfaced": [
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugxt",
+      "hazardType": "EQ",
+      "title": "M 5.0 - 120 km SSW of Kokopo, Papua New Guinea",
+      "locationName": "120 km SSW of Kokopo, Papua New Guinea",
+      "coordinates": {
+        "lon": 151.7435,
+        "lat": -5.2975,
+        "depthKm": 57.432
+      },
+      "time": 1796706724543,
+      "sourceUpdatedAt": 1796708078040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5,
+        "sig": 385
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxt.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 43
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugx6",
+      "hazardType": "EQ",
+      "title": "M 5.0 - 180 km SE of Hihifo, Tonga",
+      "locationName": "180 km SE of Hihifo, Tonga",
+      "coordinates": {
+        "lon": -172.6446,
+        "lat": -17.1496,
+        "depthKm": 10
+      },
+      "time": 1796693331251,
+      "sourceUpdatedAt": 1796694368040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5,
+        "sig": 385
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugx6.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 71
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugww",
+      "hazardType": "EQ",
+      "title": "M 5.0 - 18 km NNE of Labuan Lombok, Indonesia",
+      "locationName": "18 km NNE of Labuan Lombok, Indonesia",
+      "coordinates": {
+        "lon": 116.7154,
+        "lat": -8.3377,
+        "depthKm": 10
+      },
+      "time": 1796691825602,
+      "sourceUpdatedAt": 1796692736040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5,
+        "sig": 385
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugww.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 71
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ug9m",
+      "hazardType": "EQ",
+      "title": "M 5.0 - 133 km ENE of Diego de Almagro, Chile",
+      "locationName": "133 km ENE of Diego de Almagro, Chile",
+      "coordinates": {
+        "lon": -68.8516,
+        "lat": -25.8565,
+        "depthKm": 106.647
+      },
+      "time": 1796649134683,
+      "sourceUpdatedAt": 1796650006040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5,
+        "sig": 385
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug9m.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugxw",
+      "hazardType": "EQ",
+      "title": "M 4.9 - 175 km NE of Lospalos, Timor Leste",
+      "locationName": "175 km NE of Lospalos, Timor Leste",
+      "coordinates": {
+        "lon": 128.1716,
+        "lat": -7.4437,
+        "depthKm": 138.304
+      },
+      "time": 1796709357024,
+      "sourceUpdatedAt": 1796710326040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.9,
+        "sig": 369
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxw.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugxm",
+      "hazardType": "EQ",
+      "title": "M 4.9 - 174 km NNW of Sola, Vanuatu",
+      "locationName": "174 km NNW of Sola, Vanuatu",
+      "coordinates": {
+        "lon": 166.98,
+        "lat": -12.398,
+        "depthKm": 208.9
+      },
+      "time": 1796703491701,
+      "sourceUpdatedAt": 1796704447040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.9,
+        "sig": 369
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxm.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ug9d",
+      "hazardType": "EQ",
+      "title": "M 4.9 - 180 km NW of Port-Olry, Vanuatu",
+      "locationName": "180 km NW of Port-Olry, Vanuatu",
+      "coordinates": {
+        "lon": 165.8025,
+        "lat": -13.9821,
+        "depthKm": 10
+      },
+      "time": 1796641733405,
+      "sourceUpdatedAt": 1796643030040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.9,
+        "sig": 369
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug9d.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 64
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ug9g",
+      "hazardType": "EQ",
+      "title": "M 4.8 - 100 km ESE of Madang, Papua New Guinea",
+      "locationName": "100 km ESE of Madang, Papua New Guinea",
+      "coordinates": {
+        "lon": 146.5922,
+        "lat": -5.6296,
+        "depthKm": 104.28
+      },
+      "time": 1796645649363,
+      "sourceUpdatedAt": 1796646617040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.8,
+        "sig": 354
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug9g.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugxs",
+      "hazardType": "EQ",
+      "title": "M 4.7 - 87 km SSE of Hihifo, Tonga",
+      "locationName": "87 km SSE of Hihifo, Tonga",
+      "coordinates": {
+        "lon": -173.5004,
+        "lat": -16.6883,
+        "depthKm": 10
+      },
+      "time": 1796706371462,
+      "sourceUpdatedAt": 1796707585040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.7,
+        "sig": 340
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxs.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 53
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugpu",
+      "hazardType": "EQ",
+      "title": "M 4.7 - 122 km NNE of Caluula, Somalia",
+      "locationName": "122 km NNE of Caluula, Somalia",
+      "coordinates": {
+        "lon": 51.0584,
+        "lat": 13.0304,
+        "depthKm": 10
+      },
+      "time": 1796657000251,
+      "sourceUpdatedAt": 1796659254040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.7,
+        "sig": 340
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugpu.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 53
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ug9i",
+      "hazardType": "EQ",
+      "title": "M 4.6 - 2 km ESE of Tarragona, Philippines",
+      "locationName": "2 km ESE of Tarragona, Philippines",
+      "coordinates": {
+        "lon": 126.4695,
+        "lat": 7.0431,
+        "depthKm": 146.96
+      },
+      "time": 1796646151600,
+      "sourceUpdatedAt": 1796647102040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.6,
+        "sig": 326
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug9i.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugi5",
+      "hazardType": "EQ",
+      "title": "M 4.5 - 114 km N of Bereeda, Somalia",
+      "locationName": "114 km N of Bereeda, Somalia",
+      "coordinates": {
+        "lon": 51.2537,
+        "lat": 12.8917,
+        "depthKm": 10
+      },
+      "time": 1796654074071,
+      "sourceUpdatedAt": 1796658671040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.5,
+        "sig": 312
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugi5.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 43
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us6000ugd1",
+      "hazardType": "EQ",
+      "title": "M 4.5 - 130 km NNE of Caluula, Somalia",
+      "locationName": "130 km NNE of Caluula, Somalia",
+      "coordinates": {
+        "lon": 51.0993,
+        "lat": 13.0959,
+        "depthKm": 10
+      },
+      "time": 1796653016916,
+      "sourceUpdatedAt": 1796655250040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.5,
+        "sig": 312
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugd1.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 43
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    }
+  ],
+  "degradation": [],
+  "withdrawn": [],
+  "changeSummary": {
+    "new": 13,
+    "revised": 0,
+    "withdrawn": 0
+  }
+}
