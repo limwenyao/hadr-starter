@@ -1,0 +1,193 @@
+{
+  "generatedAt": 1798266486378,
+  "surfaced": [
+    {
+      "feed": "USGS",
+      "feedEventId": "us7000u8jv",
+      "hazardType": "EQ",
+      "title": "M 5.5 - 199 km N of Palu, Indonesia",
+      "locationName": "199 km N of Palu, Indonesia",
+      "coordinates": {
+        "lon": 119.93,
+        "lat": 0.8933,
+        "depthKm": 35
+      },
+      "time": 1798235543612,
+      "sourceUpdatedAt": 1798243243386,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5.5,
+        "sig": 465,
+        "pagerAlert": "green"
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8jv.geojson",
+      "tier": "HIGH",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "shakemap",
+        "label": "Modeled shaking (USGS ShakeMap)",
+        "isEstimate": false,
+        "maxMmi": 4
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us7000u8fv",
+      "hazardType": "EQ",
+      "title": "M 5.1 - 173 km ESE of Gizo, Solomon Islands",
+      "locationName": "173 km ESE of Gizo, Solomon Islands",
+      "coordinates": {
+        "lon": 158.1527,
+        "lat": -8.9773,
+        "depthKm": 10
+      },
+      "time": 1798190196739,
+      "sourceUpdatedAt": 1798191196040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5.1,
+        "sig": 400
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8fv.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 79
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us7000u8gw",
+      "hazardType": "EQ",
+      "title": "M 5.0 - South Sandwich Islands region",
+      "locationName": "South Sandwich Islands region",
+      "coordinates": {
+        "lon": -27.7758,
+        "lat": -56.0527,
+        "depthKm": 114.591
+      },
+      "time": 1798199156417,
+      "sourceUpdatedAt": 1798200329040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 5,
+        "sig": 385
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8gw.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us7000u8i2",
+      "hazardType": "EQ",
+      "title": "M 4.9 - 135 km SW of Puerto Madero, Mexico",
+      "locationName": "135 km SW of Puerto Madero, Mexico",
+      "coordinates": {
+        "lon": -93.2365,
+        "lat": 13.787,
+        "depthKm": 10
+      },
+      "time": 1798211896354,
+      "sourceUpdatedAt": 1798213737040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.9,
+        "sig": 369
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8i2.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 64
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us7000u8l1",
+      "hazardType": "EQ",
+      "title": "M 4.6 - 23 km SE of Kushima, Japan",
+      "locationName": "23 km SE of Kushima, Japan",
+      "coordinates": {
+        "lon": 131.4107,
+        "lat": 31.3369,
+        "depthKm": 48.744
+      },
+      "time": 1798250036838,
+      "sourceUpdatedAt": 1798255455040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.6,
+        "sig": 326
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8l1.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    },
+    {
+      "feed": "USGS",
+      "feedEventId": "us7000u8hq",
+      "hazardType": "EQ",
+      "title": "M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "locationName": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "coordinates": {
+        "lon": 73.1362,
+        "lat": 39.5516,
+        "depthKm": 10
+      },
+      "time": 1798210002817,
+      "sourceUpdatedAt": 1798231677040,
+      "updateProvenance": "source",
+      "metrics": {
+        "mag": 4.5,
+        "sig": 312
+      },
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+      "footprintRef": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8hq.geojson",
+      "tier": "MODERATE",
+      "change": {
+        "kind": "new"
+      },
+      "footprint": {
+        "provenance": "estimated",
+        "label": "Estimated felt radius",
+        "isEstimate": true,
+        "radiusKm": 43
+      },
+      "assessment": "Assessment unavailable this run — the metrics above are authoritative."
+    }
+  ],
+  "degradation": [],
+  "withdrawn": [],
+  "changeSummary": {
+    "new": 6,
+    "revised": 0,
+    "withdrawn": 0
+  }
+}
